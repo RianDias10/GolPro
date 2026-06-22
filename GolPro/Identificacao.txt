@@ -1,0 +1,11 @@
+Trabalho N3 - Programacao Orientada a Objetos
+Projeto sorteado: Projeto 10 - GolPro (Campeonato Esportivo)
+
+Aluno: Rian Dias
+Tipo de entrega: Individual
+
+Nivel de nota escolhido: 10 (dez) + Bonus
+- Bonus 1: Heranca com templates (classe BaseCRUD generica, herdada por
+  TimeController, JogadorController e PartidaController).
+- Bonus 2: Camada View separada (TimeView, JogadorView, PartidaView),
+  herdando de Tela e encapsulando ShowForm/ShowData/EnterData.

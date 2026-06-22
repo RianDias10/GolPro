@@ -1,0 +1,13 @@
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\GolPro.exe.config
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\GolPro.exe
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\GolPro.pdb
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\mscorlib.dll
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\pt-BR\mscorlib.resources.dll
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\normidna.nlp
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\normnfc.nlp
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\normnfd.nlp
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\normnfkc.nlp
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\bin\Debug\normnfkd.nlp
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\obj\Debug\GolPro.csprojResolveAssemblyReference.cache
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\obj\Debug\GolPro.exe
+C:\Users\tkrsss10\Desktop\Codigo fonte do Sistema Biblioteca (completo)\GolPro\obj\Debug\GolPro.pdb
